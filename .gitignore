@@ -72,6 +72,16 @@ web_modules/
 # dotenv environment variables file
 .env
 .env.test
+.env.*
+!.env.example
+captures/
+*.har
+*.har.json
+*.pem
+cookies*.json
+storage-state*.json
+scripts/29cm-check-*.json
+scripts/interpark-http-probe-result.json
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache

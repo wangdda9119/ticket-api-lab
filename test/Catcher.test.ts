@@ -3,15 +3,16 @@ import Catcher from '../lib/actor/Catcher';
 import Accessor from '../lib/actor/Accessor';
 import Repository from '../lib/actor/Repository';
 
-describe('자리잡기!', () => {
+// Historical live-service example; can reserve a real seat when configured.
+describe.skip('자리잡기!', () => {
   it('해보자!', async () => {
     const config = Config.of({
       goodsCode: '22003760',
       placeCode: '20000611',
       playSeq: '003',
 
-      username: 'qudwns1031',
-      password: 'ㅎ',
+      username: 'YOUR_ACCOUNT',
+      password: '',
 
       captureRegex: '.*' // 다
     });

@@ -1,0 +1,213 @@
+{
+  "capturedAt": "2026-10-30T15:08:33.498Z",
+  "timeZone": "Asia/Seoul",
+  "itemId": "4347803",
+  "sourceCommit": "de92d1d8c6a72442d478ac37bc19d75fea6e2990",
+  "scope": "At most five unauthenticated GET requests; first returned round only.",
+  "requests": [
+    {
+      "stage": "catalog-to-product",
+      "url": "https://ticket.29cm.co.kr/api/public/product/ticket/item/code?itemId=4347803",
+      "method": "GET",
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "resultCode": "200",
+      "resultMessage": "Success",
+      "dataShape": "number",
+      "elapsedMs": 123
+    },
+    {
+      "stage": "product-info",
+      "url": "https://ticket.29cm.co.kr/api/public/product/ticket/info?productMasterCode=1322",
+      "method": "GET",
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "resultCode": "200",
+      "resultMessage": "Success",
+      "dataShape": "object",
+      "elapsedMs": 35
+    },
+    {
+      "stage": "rounds",
+      "url": "https://ticket.29cm.co.kr/api/public/product/ticket/turn/info?productMasterCode=1322",
+      "method": "GET",
+      "httpStatus": 200,
+      "contentType": "application/json",
+      "resultCode": "200",
+      "resultMessage": "Success",
+      "dataShape": "array(1)",
+      "elapsedMs": 32
+    },
+    {
+      "stage": "grade-availability",
+      "url": "https://ticket.29cm.co.kr/api/public/product/ticket/turn/detail/seat/info?productMasterCode=1322&turnSequence=12626",
+      "method": "GET",
+      "httpStatus": 401,
+      "contentType": "application/json;charset=UTF-8",
+      "error": "HTTP 401; stopped without retry",
+      "elapsedMs": 28
+    }
+  ],
+  "outcome": "stopped",
+  "productMasterCode": "1322",
+  "product": {
+    "productName": "블랙컴뱃 17 : VANTABLACK",
+    "placeName": "고척 스카이돔",
+    "productRunStartDate": "2026. 11. 21",
+    "productRunEndDate": "2026. 11. 21",
+    "seatGradePriceList": [
+      {
+        "seatGradeName": "블랙티넘 2인 테이블",
+        "seatGradeColorCode": "#57504E",
+        "seatGradePrice": 2000000,
+        "pfrdRank": 1
+      },
+      {
+        "seatGradeName": "블랙티넘",
+        "seatGradeColorCode": "#57504E",
+        "seatGradePrice": 1000000,
+        "pfrdRank": 2
+      },
+      {
+        "seatGradeName": "선수입장로석",
+        "seatGradeColorCode": "#CC4951",
+        "seatGradePrice": 400000,
+        "pfrdRank": 3
+      },
+      {
+        "seatGradeName": "로얄석",
+        "seatGradeColorCode": "#4E9B53",
+        "seatGradePrice": 300000,
+        "pfrdRank": 4
+      },
+      {
+        "seatGradeName": "플로어석",
+        "seatGradeColorCode": "#91CE4D",
+        "seatGradePrice": 200000,
+        "pfrdRank": 5
+      },
+      {
+        "seatGradeName": "플로어 이코노미",
+        "seatGradeColorCode": "#8E4AA2",
+        "seatGradePrice": 150000,
+        "pfrdRank": 6
+      },
+      {
+        "seatGradeName": "다이아석",
+        "seatGradeColorCode": "#D4567B",
+        "seatGradePrice": 150000,
+        "pfrdRank": 7
+      },
+      {
+        "seatGradeName": "1층 테이블석(2인)",
+        "seatGradeColorCode": "#6F80B9",
+        "seatGradePrice": 260000,
+        "pfrdRank": 8
+      },
+      {
+        "seatGradeName": "1층 테이블석(3인)",
+        "seatGradeColorCode": "#6F80B9",
+        "seatGradePrice": 390000,
+        "pfrdRank": 9
+      },
+      {
+        "seatGradeName": "1층 스탠다드",
+        "seatGradeColorCode": "#1DB9A4",
+        "seatGradePrice": 130000,
+        "pfrdRank": 10
+      },
+      {
+        "seatGradeName": "1층 이코노미",
+        "seatGradeColorCode": "#7CD8CB",
+        "seatGradePrice": 100000,
+        "pfrdRank": 11
+      },
+      {
+        "seatGradeName": "1층 커플석(2인)",
+        "seatGradeColorCode": "#1DB9A4",
+        "seatGradePrice": 400000,
+        "pfrdRank": 12
+      },
+      {
+        "seatGradeName": "2층 테이블석(2인)",
+        "seatGradeColorCode": "#31519A",
+        "seatGradePrice": 220000,
+        "pfrdRank": 13
+      },
+      {
+        "seatGradeName": "2층 테이블석(3인)",
+        "seatGradeColorCode": "#31519A",
+        "seatGradePrice": 330000,
+        "pfrdRank": 14
+      },
+      {
+        "seatGradeName": "2층 스탠다드",
+        "seatGradeColorCode": "#4B7698",
+        "seatGradePrice": 110000,
+        "pfrdRank": 15
+      },
+      {
+        "seatGradeName": "2층 이코노미",
+        "seatGradeColorCode": "#7BBBE1",
+        "seatGradePrice": 90000,
+        "pfrdRank": 16
+      },
+      {
+        "seatGradeName": "2층 커플석(2인)",
+        "seatGradeColorCode": "#4B7698",
+        "seatGradePrice": 400000,
+        "pfrdRank": 17
+      },
+      {
+        "seatGradeName": "스카이박스 20인룸",
+        "seatGradeColorCode": "#349FBC",
+        "seatGradePrice": 2000000,
+        "pfrdRank": 18
+      },
+      {
+        "seatGradeName": "스카이박스 14인룸",
+        "seatGradeColorCode": "#349FBC",
+        "seatGradePrice": 1400000,
+        "pfrdRank": 19
+      },
+      {
+        "seatGradeName": "스카이박스 9인룸",
+        "seatGradeColorCode": "#349FBC",
+        "seatGradePrice": 900000,
+        "pfrdRank": 20
+      },
+      {
+        "seatGradeName": "스카이박스 6인룸",
+        "seatGradeColorCode": "#349FBC",
+        "seatGradePrice": 600000,
+        "pfrdRank": 21
+      },
+      {
+        "seatGradeName": "3층 지정석",
+        "seatGradeColorCode": "#E88029",
+        "seatGradePrice": 99000,
+        "pfrdRank": 22
+      },
+      {
+        "seatGradeName": "4층 지정석",
+        "seatGradeColorCode": "#F5D623",
+        "seatGradePrice": 79000,
+        "pfrdRank": 23
+      },
+      {
+        "seatGradeName": "휠체어석",
+        "seatGradeColorCode": "#BEA886",
+        "seatGradePrice": 100000,
+        "pfrdRank": 24
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "turnSequence": 12626,
+      "turnDateTime": "2026-11-21T13:00:00",
+      "placeId": "529"
+    }
+  ],
+  "reason": "HTTP 401; stopped without retry"
+}

@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-10-30T15:09:20.511Z",
+  "client": "Node.js built-in fetch",
+  "url": "https://ticket.29cm.co.kr/api/public/product/ticket/turn/detail/seat/info?productMasterCode=1322&turnSequence=12626",
+  "status": 401,
+  "body": {
+    "resultCode": "401",
+    "resultMessage": "로그인이 필요합니다."
+  }
+}

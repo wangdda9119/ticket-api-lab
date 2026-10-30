@@ -2,7 +2,8 @@ import Config from '../lib/Config';
 import Accessor from '../lib/actor/Accessor';
 import SeatMapParser from '../lib/actor/SeatMapParser';
 
-describe('좌석 맵 해석', () => {
+// Historical live-service example; use the explicit one-shot probe instead.
+describe.skip('좌석 맵 해석', () => {
   it('예약 가능 좌석 가져오기', async () => {
     const accessor = new Accessor(Config.of({
       goodsCode: '22003760',
