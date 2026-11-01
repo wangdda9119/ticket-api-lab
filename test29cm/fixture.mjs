@@ -12,6 +12,7 @@ export function fixture() {
   const routes = new Map([
     ['/api/public/product/ticket/item/code', 1292],
     ['/api/public/product/ticket/info', product],
+    ['/api/public/product/ticket/turn/seat/info', {zoneSelectionUseYn: 'N'}],
     ['/api/public/product/ticket/turn/detail/seat/info', [{...scope, soldOutYn: 'N', orderPerPurchaseQuantity: 4, salePatternCode: '2', turnDateTime: '2099-01-02T18:00:00', quantityList: [{seatGradeCode: '001', turnClassificationRemainingProductQuantity: 2}]}]],
     ['/api/member/me', [{id: 42}]],
     ['/api/preempt/seat/info', {...scope, seatAssignUnits: seats}],

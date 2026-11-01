@@ -1,0 +1,154 @@
+{
+  "checkedAt": "2026-11-01T16:35:38.383Z",
+  "itemId": 4347803,
+  "productMasterCode": 1322,
+  "turnSequence": 12626,
+  "zonePlaceId": 529,
+  "selectedPlaceId": 530,
+  "zoneName": "F216",
+  "discoveredZoneCount": 146,
+  "seatRecords": 82,
+  "selection": [
+    {
+      "seatUnitId": "seat-20",
+      "row": "A",
+      "num": "1",
+      "grade": "005"
+    },
+    {
+      "seatUnitId": "seat-19",
+      "row": "A",
+      "num": "2",
+      "grade": "005"
+    }
+  ],
+  "totalKrw": 400000,
+  "mobileTicket": true,
+  "saleWindowOpen": false,
+  "actualHoldAttempted": false,
+  "paymentExecuted": false,
+  "requests": [
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/public/product/ticket/item/code",
+      "httpStatus": 200,
+      "elapsedMs": 164,
+      "schemaHash": "c2fad55a60671ebc"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/public/product/ticket/info",
+      "httpStatus": 200,
+      "elapsedMs": 42,
+      "schemaHash": "da1ae76a96a1c6fc"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/public/product/ticket/turn/detail/seat/info",
+      "httpStatus": 401,
+      "elapsedMs": 56,
+      "errorCode": "HTTP_401",
+      "schemaHash": "84811a3e35f63eb2"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/member/me",
+      "httpStatus": 401,
+      "elapsedMs": 58,
+      "errorCode": "HTTP_401",
+      "schemaHash": "84811a3e35f63eb2"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/public/product/ticket/turn/seat/info",
+      "httpStatus": 200,
+      "elapsedMs": 109,
+      "schemaHash": "4668ee101df6f4c8"
+    },
+    {
+      "stage": "AUTH_REFRESH",
+      "method": "POST",
+      "origin": "https://user-auth-api.29cm.co.kr",
+      "path": "/api/v1/auth/refresh",
+      "httpStatus": 200,
+      "schemaHash": "de62373e4ea20baa"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/member/me",
+      "httpStatus": 200,
+      "elapsedMs": 52,
+      "schemaHash": "0b329d85bf045d00"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/public/product/ticket/turn/detail/seat/info",
+      "httpStatus": 200,
+      "elapsedMs": 87,
+      "schemaHash": "8727a9bdfcb8bbf4"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/order/unit/zones/remains",
+      "httpStatus": 200,
+      "elapsedMs": 137,
+      "schemaHash": "4bc3a86fc77c722c"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/public/product/ticket/use/fee/info",
+      "httpStatus": 200,
+      "elapsedMs": 40,
+      "schemaHash": "e6ed10b048e98430"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/preempt/order/quantity/check",
+      "httpStatus": 200,
+      "elapsedMs": 50,
+      "schemaHash": "fa8b97cadc7ac3c5"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/order/unit/assigns/grades",
+      "httpStatus": 200,
+      "elapsedMs": 50,
+      "schemaHash": "225e710d2b9c1469"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/order/assigns/prices",
+      "httpStatus": 200,
+      "elapsedMs": 56,
+      "schemaHash": "d20f166053689863"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/preempt/seat/info",
+      "httpStatus": 200,
+      "elapsedMs": 49,
+      "schemaHash": "3d323a5e8a4b9e5b"
+    },
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/order/unit/places/langs",
+      "httpStatus": 200,
+      "elapsedMs": 49,
+      "schemaHash": "6087514ed81b085c"
+    }
+  ]
+}

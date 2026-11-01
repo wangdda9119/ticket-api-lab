@@ -1,0 +1,219 @@
+[
+  {
+    "path": "/api/public/product/ticket/turn/seat/info",
+    "query": {
+      "productMasterCode": 1322
+    },
+    "data": {
+      "turnTotalCount": 1,
+      "fastestOrderAvailableMonth": null,
+      "turnList": [
+        {
+          "productMasterCode": 1322,
+          "turnSequence": 12626,
+          "turnDateTime": "2026-11-21T13:00:00",
+          "cancelPossibleDateTime": "2026-11-18T23:59:00",
+          "turnDate": "20261121",
+          "turnDateView": "2026.11.21",
+          "turnTimeView": "13:00",
+          "soldOutYn": "N",
+          "productCompositionCode": null,
+          "orderPerPurchaseQuantity": null,
+          "salePatternCode": null,
+          "floorUseYn": null,
+          "blockNameUseYn": null,
+          "seatrowUseYn": null,
+          "numUseYn": null,
+          "pos1UseYn": null,
+          "pos2UseYn": null,
+          "placeId": "529",
+          "productName": null,
+          "ticketCastNames": null,
+          "preSaleUseYn": "N",
+          "quantityList": [
+            {
+              "seatGradeName": "블랙티넘 2인 테이블",
+              "seatGradeCode": "001",
+              "turnClassificationRemainingProductQuantity": 16
+            },
+            {
+              "seatGradeName": "블랙티넘",
+              "seatGradeCode": "002",
+              "turnClassificationRemainingProductQuantity": 14
+            },
+            {
+              "seatGradeName": "선수입장로석",
+              "seatGradeCode": "003",
+              "turnClassificationRemainingProductQuantity": 426
+            },
+            {
+              "seatGradeName": "로얄석",
+              "seatGradeCode": "004",
+              "turnClassificationRemainingProductQuantity": 1460
+            },
+            {
+              "seatGradeName": "플로어석",
+              "seatGradeCode": "005",
+              "turnClassificationRemainingProductQuantity": 2960
+            },
+            {
+              "seatGradeName": "플로어 이코노미",
+              "seatGradeCode": "006",
+              "turnClassificationRemainingProductQuantity": 1587
+            },
+            {
+              "seatGradeName": "다이아석",
+              "seatGradeCode": "007",
+              "turnClassificationRemainingProductQuantity": 0
+            },
+            {
+              "seatGradeName": "1층 테이블석(2인)",
+              "seatGradeCode": "008",
+              "turnClassificationRemainingProductQuantity": 107
+            },
+            {
+              "seatGradeName": "1층 테이블석(3인)",
+              "seatGradeCode": "009",
+              "turnClassificationRemainingProductQuantity": 4
+            },
+            {
+              "seatGradeName": "1층 스탠다드",
+              "seatGradeCode": "010",
+              "turnClassificationRemainingProductQuantity": 1234
+            },
+            {
+              "seatGradeName": "1층 이코노미",
+              "seatGradeCode": "011",
+              "turnClassificationRemainingProductQuantity": 999
+            },
+            {
+              "seatGradeName": "1층 커플석(2인)",
+              "seatGradeCode": "012",
+              "turnClassificationRemainingProductQuantity": 0
+            },
+            {
+              "seatGradeName": "2층 테이블석(2인)",
+              "seatGradeCode": "013",
+              "turnClassificationRemainingProductQuantity": 74
+            },
+            {
+              "seatGradeName": "2층 테이블석(3인)",
+              "seatGradeCode": "014",
+              "turnClassificationRemainingProductQuantity": 2
+            },
+            {
+              "seatGradeName": "2층 스탠다드",
+              "seatGradeCode": "015",
+              "turnClassificationRemainingProductQuantity": 202
+            },
+            {
+              "seatGradeName": "2층 이코노미",
+              "seatGradeCode": "016",
+              "turnClassificationRemainingProductQuantity": 800
+            },
+            {
+              "seatGradeName": "2층 커플석(2인)",
+              "seatGradeCode": "017",
+              "turnClassificationRemainingProductQuantity": 0
+            },
+            {
+              "seatGradeName": "스카이박스 20인룸",
+              "seatGradeCode": "018",
+              "turnClassificationRemainingProductQuantity": 0
+            },
+            {
+              "seatGradeName": "스카이박스 14인룸",
+              "seatGradeCode": "019",
+              "turnClassificationRemainingProductQuantity": 0
+            },
+            {
+              "seatGradeName": "스카이박스 9인룸",
+              "seatGradeCode": "020",
+              "turnClassificationRemainingProductQuantity": 5
+            },
+            {
+              "seatGradeName": "스카이박스 6인룸",
+              "seatGradeCode": "021",
+              "turnClassificationRemainingProductQuantity": 4
+            },
+            {
+              "seatGradeName": "3층 지정석",
+              "seatGradeCode": "022",
+              "turnClassificationRemainingProductQuantity": 1078
+            },
+            {
+              "seatGradeName": "4층 지정석",
+              "seatGradeCode": "023",
+              "turnClassificationRemainingProductQuantity": 5046
+            },
+            {
+              "seatGradeName": "휠체어석",
+              "seatGradeCode": "024",
+              "turnClassificationRemainingProductQuantity": 40
+            }
+          ]
+        }
+      ],
+      "turnDateList": null,
+      "zoneSelectionUseYn": "Y"
+    }
+  },
+  {
+    "path": "/api/public/product/ticket/turn/seat/info",
+    "query": {
+      "productMasterCode": 1292
+    },
+    "data": {
+      "turnTotalCount": 1,
+      "fastestOrderAvailableMonth": null,
+      "turnList": [
+        {
+          "productMasterCode": 1292,
+          "turnSequence": 12467,
+          "turnDateTime": "2026-11-08T18:00:00",
+          "cancelPossibleDateTime": "2026-11-07T23:59:00",
+          "turnDate": "20261108",
+          "turnDateView": "2026.11.08",
+          "turnTimeView": "18:00",
+          "soldOutYn": "N",
+          "productCompositionCode": null,
+          "orderPerPurchaseQuantity": null,
+          "salePatternCode": null,
+          "floorUseYn": null,
+          "blockNameUseYn": null,
+          "seatrowUseYn": null,
+          "numUseYn": null,
+          "pos1UseYn": null,
+          "pos2UseYn": null,
+          "placeId": "363",
+          "productName": null,
+          "ticketCastNames": null,
+          "preSaleUseYn": "N",
+          "quantityList": [
+            {
+              "seatGradeName": "지정석",
+              "seatGradeCode": "001",
+              "turnClassificationRemainingProductQuantity": 158
+            }
+          ]
+        }
+      ],
+      "turnDateList": null,
+      "zoneSelectionUseYn": "N"
+    }
+  },
+  {
+    "path": "/api/order/unit/zones",
+    "query": {
+      "zonePlaceId": 529
+    },
+    "data": {
+      "zonePlaceId": 529,
+      "seatZoneImageUrl": "https://ticket.img.one.musinsa.com/chart/529/background/89bd8f87-cdeb-4c8c-9e13-b42661cd61a6.svg",
+      "seatZoneJsonUrl": "https://ticket.img.one.musinsa.com/chart/529/a0d55b9b-2dd3-4d9e-9975-d69701d143d8.json",
+      "minimapYn": null,
+      "memo": null,
+      "saveStatusCode": null
+    }
+  }
+]

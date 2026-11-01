@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-11-01T16:40:27.064Z",
+  "itemId": 4347803,
+  "productMasterCode": 1322,
+  "turnSequence": 12626,
+  "productName": "블랙컴뱃 17 : VANTABLACK",
+  "opensAt": "2026-11-02 18:00:00",
+  "serverTime": "2026-11-02T01:40:26.682204557",
+  "saleWindowOpen": false,
+  "bookingMode": "ZONE_THEN_DESIGNATED_SEAT",
+  "zonePlaceId": 529,
+  "selectedPlaceId": 530,
+  "selectedZoneName": "F216",
+  "zoneCount": 146,
+  "seatMapAvailable": true,
+  "seatRecordCount": 82,
+  "deliveryMode": "MOBILE",
+  "queueKey": "eventKey_4347803",
+  "selection": {
+    "valid": true,
+    "quantity": 2,
+    "totalKrw": 400000,
+    "seatIds": [
+      "seat-20",
+      "seat-19"
+    ]
+  },
+  "credentialExpiresAt": "2026-11-01T17:35:37.000Z",
+  "credentialExpiryIsTokenClaimOnly": true,
+  "willNeedTokenRefreshBeforeOpening": true,
+  "normalAuthRefreshAvailable": true,
+  "apiReadyNow": false,
+  "browserHandoffVerified": false,
+  "bookingWritesPerformed": false,
+  "paymentExecuted": false,
+  "note": "Preflight verifies current reads and local payload construction, not future admission, a successful hold, or browser checkout rendering."
+}
