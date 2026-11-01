@@ -1,0 +1,51 @@
+{
+  "testedAt": "2026-11-01T16:21:19.510Z",
+  "verifiedAt": "2026-11-01T16:22:03.566Z",
+  "itemId": 4244274,
+  "productMasterCode": 1292,
+  "turnSequence": 12467,
+  "placeId": 363,
+  "stage": "CHECKOUT_DATA_READY",
+  "holdSucceeded": true,
+  "heldQuantity": 2,
+  "serverProcessingMillis": 22,
+  "processIdIssued": true,
+  "checkoutDataGenerated": true,
+  "totalKrw": 154000,
+  "paymentMethodCount": 8,
+  "seats": [
+    {
+      "seatUnitId": "seat-25",
+      "floor": "1",
+      "seatrow": "D",
+      "num": "1",
+      "seatGradeCode": "001",
+      "postHoldSaleStatus": "0",
+      "postHoldPreemptStatus": "1"
+    },
+    {
+      "seatUnitId": "seat-26",
+      "floor": "1",
+      "seatrow": "D",
+      "num": "2",
+      "seatGradeCode": "001",
+      "postHoldSaleStatus": "0",
+      "postHoldPreemptStatus": "1"
+    }
+  ],
+  "allSelectedSeatsNowPreempted": true,
+  "paymentSessionCreated": false,
+  "paymentExecuted": false,
+  "browserCheckoutRendered": false,
+  "holdReleasedByClient": false,
+  "requests": [
+    {
+      "method": "GET",
+      "origin": "https://ticket.29cm.co.kr",
+      "path": "/api/preempt/seat/info",
+      "httpStatus": 200,
+      "elapsedMs": 148
+    }
+  ],
+  "note": "Single real hold and process-ID creation. Follow-up GET checks selected seats. No purchase or browser checkout rendering. Temporary hold may expire."
+}
