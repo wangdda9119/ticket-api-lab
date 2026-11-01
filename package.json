@@ -3,6 +3,8 @@
   "version": "0.0.1",
   "description": "인터파크 취소표 watcher",
   "scripts": {
+    "29cm": "node scripts/ticket29cm.mjs",
+    "test:29cm": "node --test test29cm/*.test.mjs",
     "test": "jest",
     "dev": "nodemon --exec ts-node index.ts",
     "build": "tsc",

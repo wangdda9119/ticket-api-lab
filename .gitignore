@@ -244,3 +244,9 @@ dist
 .yarn/install-state.gz
 .pnp.*
 
+
+# Private authenticated runtime and cURL captures
+runtime/
+*.private.json
+*cURL*.txt
+*curl*.txt
